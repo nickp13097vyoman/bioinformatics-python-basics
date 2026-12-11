@@ -5,6 +5,7 @@ foundational python tools for biological sequence analysis and lab calculations.
 
 welcome to my bioinformatics repository! as a b.sc. biotechnology student, I am building foundational python tools to analyze biological sequences and automate lab calculations 
 
+my mail: nickp13097@icloud.com
 
 ##   projects  list 
 
